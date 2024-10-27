@@ -49,4 +49,5 @@ We reserve the right to request a one-on-one meeting to review code, implementat
 ### Meetings
 | Date & Time | Subject | Location | Notes |
 | ----------- | ------- | -------- | ----- |
-| 10/18, 1pm  | Initial meeting | Library | Delegated initial tasks | |
+| 10/18, 1pm  | Initial meeting | Library | Delegated initial tasks |
+| 
