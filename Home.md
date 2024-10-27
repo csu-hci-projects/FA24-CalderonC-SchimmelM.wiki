@@ -1,8 +1,14 @@
 # Welcome to the FA24-CalderonC-SchimmelM wiki!
-The following is an edited version of the assignment prompt, with delegation of duties:
+Our application is from Unreal. So just like any other game file, you simply must click on it to play (or press play in the editor)
 
-To receive full credit you must:
-Create 3 unique levels
+Our video showcasing the features: https://youtu.be/7sNY5H7I-HM
+
+"A longer video where you explain all your blueprints": https://youtu.be/baGsv8WfBK4
+
+Anything you may have used:
+We used the lab videos to inform our project.
+
+The following is an edited version of the assignment prompt, with "what each member did and didn't do":
 ## MENU - CADEN
 One level must be a “menu” scene with a start button that loads the first level and a quit button that exits the game. (10 PTS)
 ## NON-MENU - MATTHEW
