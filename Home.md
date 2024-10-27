@@ -1,8 +1,9 @@
 # Welcome to the FA24-CalderonC-SchimmelM wiki!
-The following is an edited version of the assignment prompt, with delegation of duties:
 
-To receive full credit you must:
-Create 3 unique levels
+Links:
+Matthew:
+I used the following link for health variable topics
+The following is an edited version of the assignment prompt, with delegation of duties:
 ## MENU - CADEN
 One level must be a “menu” scene with a start button that loads the first level and a quit button that exits the game. (10 PTS)
 ## NON-MENU - MATTHEW
